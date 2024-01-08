@@ -27,8 +27,3 @@
 [👤 Siem](https://github.com/Siem-P)  
 
 ## ✨ Extra's
-
-## backup
-Hier kommen wiki data van vorige sprints. Zodat we alles op 1 plek hebben staan.
-
-[sprint ...](#)  
