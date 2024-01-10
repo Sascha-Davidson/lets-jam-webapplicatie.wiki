@@ -12,3 +12,6 @@ Wij doen testen aan de hand van:
 **HTML Validator:**
 > Valideren van de HTML.
 
+**Lighthouse Test:**
+> A11Y test
+
