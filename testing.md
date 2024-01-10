@@ -1,0 +1,14 @@
+# Inhoudsopgave
+
+[Kopnaam](./'Kopnaam')
+
+## Projectstructuur - Test fase
+
+Wij doen testen aan de hand van:
+
+**PageSpeed Insights:**
+> Checken van performance
+
+**HTML Validator:**
+> Valideren van de HTML.
+
