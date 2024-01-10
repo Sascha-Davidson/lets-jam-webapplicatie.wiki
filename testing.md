@@ -7,11 +7,13 @@
 Wij doen testen aan de hand van:
 
 **PageSpeed Insights:**
-> Checken van performance
+- Checken van performance
 
 **HTML Validator:**
-> Valideren van de HTML.
+- Valideren van de HTML.
 
 **Lighthouse Test:**
-> A11Y test
+- A11Y test
 
+**Pull Request reviews**
+- Test documentatie in de desbetreffende PR beschrijven.
