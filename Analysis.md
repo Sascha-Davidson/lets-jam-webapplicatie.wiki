@@ -1,9 +1,5 @@
-Analysefase
-
 
 # Inhoudsopgave
-
-
 
 ## Projectstructuur
 
