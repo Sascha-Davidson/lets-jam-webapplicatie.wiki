@@ -27,4 +27,4 @@
 [👤 Siem](https://github.com/Siem-P)  
 
 ## ✨ Extra's
-[samenwerken + regels](./samenwerken%en%regels)
+[samenwerken + regels](./samenwerken-en-regels)
