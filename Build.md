@@ -40,3 +40,4 @@ Zodra er op een link gedrukt wordt dan wordt de functie afgevuurd en checkt dan 
     {#if isActiveTab("#statistics") }
 ```
  
+De **Progressive Enhancement** hier is wanneer JavaScript uit staat, of het niet doet, alle `<sections>` zichtbaar zijn voor de gebruiker. Op het mobile-first design zullen deze dan onder elkaar tevoorschijn komen.
