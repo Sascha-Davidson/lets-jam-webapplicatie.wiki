@@ -19,7 +19,7 @@ Voor het maken van een mobile first view is er een functionaliteit nodig om van 
 
 Hiervoor heb ik een `<nav>` aangemaakt waar een `<ul>` leeft met een paar `<li>`. In de `<li>` zitten dan `<a>` elementen die het volgende doen.
 
-Hier staat een dynamisch stuk code die kijkt op welke tab (of <a>) gedrukt wordt. Dan wordt de onderstaande functie afgevuurd. Deze returned de conditie die waar is.
+Hier staat een dynamisch stuk code die kijkt op welke tab (of `<a>` element) gedrukt wordt. Dan wordt de onderstaande functie afgevuurd. Deze returned de conditie die waar is.
 
 ```svelte
     <li><a href="#info" class:active={$page.url.hash === '#info'}>Info</a></li>
