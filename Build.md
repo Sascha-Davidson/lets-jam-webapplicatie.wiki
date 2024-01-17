@@ -19,14 +19,13 @@ Voor het maken van een mobile first view is er een functionaliteit nodig om van 
 
 Hiervoor heb ik een `<nav>` aangemaakt waar een `<ul>` leeft met een paar `<li>`. In de `<li>` zitten dan `<a>` elementen die het volgende doen.
 
-
-
 ```svelte
     <li><a href="#info" class:active={$page.url.hash === '#info'}>Info</a></li>
     <li><a href="#resume"class:active={$page.url.hash === '#resume'}>Resume</a></li>
     <li><a href="#statistics" class:active={$page.url.hash === '#statistics'}>Statistics</a></li>
 ```
 
+Zodra er op een link gedrukt wordt dan wordt de functie afgevuurd en checkt dan of de `tab` gelijk is aan de `$page.url.hash`. Zo ja, dan wordt de `<section>` waar deze conditie aan voldoet zichtbaar en zullen de `<sections>` die hier niet aan voldoen niet zichtbaar worden.
 
 ```svelte
 const isActiveTab = (tab) => {
@@ -34,7 +33,7 @@ const isActiveTab = (tab) => {
     }
 ```
 
-Zodra er op een link gedrukt wordt dan wordt de functie afgevuurd en checkt dan of de `tab` gelijk is aan de `$page.url.hash`. Zo ja, dan wordt de `<section>` waar deze conditie aan voldoet zichtbaar en zullen de `<sections>` die hier niet aan voldoen niet zichtbaar worden.
+Als een tab gelijk is aan een van de opties dan zal deze sectie zichtbaar worden.
 
 ```svelte
     {#if isActiveTab("#statistics") }
