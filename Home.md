@@ -4,7 +4,7 @@
 
 Welcome to the wiki of our project! We are Rosa, Luuk, Ralph, Siem, and Sascha — the talented team behind the Ulti.TV Commentary Tool. Discover everything about our efforts to build an impressive web application that elevates the experience for tournament organizers and players.
 
-### Our Web-App: [Ulti.TV Commentary Tool]
+### Our Web-App
 
 Visit our website: [Link to the Commentary Tool](https://lets-jam-webapplicatie-xi.vercel.app/)
 
