@@ -19,3 +19,7 @@ In PageSpeed Insights the website scored a bit low. There was a layout shift tha
 #### Scenario's
 
 1. Je bent een commentator die graag de statstieken wilt oplezen voor een wedstrijd. Je wilt graag meer ruimte voor de statistieken scherm en opent daarom alleen het statistieken gedeelte op volledig scherm.
+
+#### Feedback
+
+- `Toggle fullscreen` knop mag wel wat duidelijker.
