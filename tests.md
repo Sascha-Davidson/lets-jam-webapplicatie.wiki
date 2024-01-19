@@ -6,7 +6,7 @@ In PageSpeed Insights the website scored a bit low. There was a layout shift tha
 
 ## User tests
 
-### Statsreader/[uid] paga
+### Statsreader/[uid] page
 
 #### Taken
 
