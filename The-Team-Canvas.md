@@ -1,1 +1,1 @@
-![image](https://github.com/Sascha-davidson/lets-jam-webapplicatie/assets/47314813/71f990c9-b6ce-493c-aca8-24d9683a6817)
+![image](https://github.com/Sascha-davidson/lets-jam-webapplicatie/assets/47314813/187bf437-044d-48df-805f-9c17cf8d46b9)
