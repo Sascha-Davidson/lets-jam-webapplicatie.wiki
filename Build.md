@@ -40,3 +40,14 @@ Als een tab gelijk is aan een van de opties dan zal deze sectie zichtbaar worden
 ```
  
 De **Progressive Enhancement** hier is wanneer JavaScript uit staat, of het niet doet, alle `<sections>` zichtbaar zijn voor de gebruiker. Op het mobile-first design zullen deze dan onder elkaar tevoorschijn komen.
+
+## Progresive inhanced dialog
+> Work by Sascha
+
+![image](https://github.com/Sascha-davidson/lets-jam-webapplicatie/assets/112861160/5897365e-1c07-47cc-9fa5-f4b0a2ea452e)
+
+I wanted to add an extra step to check if the user really wants to delete a player or team. Suppose you accidentally click on the delete button and it is immediately deleted, which is annoying if this was not the intention. That's why I chose to add a check.
+
+I can place this check in several places, such as on a separate page, under/next to the main content, in a dialogue, etc. I chose to use a dialogue. This is just not accessible, a dialogue depends on JavaScript. So I used a different way to make it accessible.
+
+I place the content of my dialogue somewhere else on the page and used javascript to create a dialogue and put the content in it. If JavaScript is not enabled you can still find the form and if it is enabled you will get a nice dialog. Below you can see how I did it:
