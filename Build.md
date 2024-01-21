@@ -58,6 +58,7 @@ I have 3 elements that I use to make it accessible, these are:
 * delete button (navigate/trigger dialog)
 * dialog content (form/form container)
 
+**OnMount**
 If you want to add custom JavaScript to the page in Sveltekit, you have to do it in an onmount. The onMount function schedules a callback to run as soon as the component has been mounted to the DOM.
 
 I started with an if statement that was created to see if browsers accept the dialog. If so, perform the following functions and if not, do nothing. in this if statement I search for my elements (delete button and form/form container) or create my elements (create dialog).
