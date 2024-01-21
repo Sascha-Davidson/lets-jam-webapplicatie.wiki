@@ -48,6 +48,48 @@ De **Progressive Enhancement** hier is wanneer JavaScript uit staat, of het niet
 
 I wanted to add an extra step to check if the user really wants to delete a player or team. Suppose you accidentally click on the delete button and it is immediately deleted, which is annoying if this was not the intention. That's why I chose to add a check.
 
-I can place this check in several places, such as on a separate page, under/next to the main content, in a dialogue, etc. I chose to use a dialogue. This is just not accessible, a dialogue depends on JavaScript. So I used a different way to make it accessible.
+I can place this check in several places, such as on a separate page, under/next to the main content, in a dialogue, etc. I chose to use a dialogue. Unfortunately this is not accessible, a dialogue depends on JavaScript. So I used a different way to make it accessible.
 
-I place the content of my dialogue somewhere else on the page and used javascript to create a dialogue and put the content in it. If JavaScript is not enabled you can still find the form and if it is enabled you will get a nice dialog. Below you can see how I did it:
+I place the content of my dialogue somewhere else on the page and used javascript to create a dialogue and put the content in it. If JavaScript is not enabled you can still find the form and if it is enabled you will get a nice dialog. Below I write what I do and how it works:
+
+### how it works
+I have 3 elements that I use to make it accessible, these are:
+* dialog (create function)
+* delete button (navigate/trigger dialog)
+* dialog content (form/form container)
+
+If you want to add custom JavaScript to the page in Sveltekit, you have to do it in an onmount. The onMount function schedules a callback to run as soon as the component has been mounted to the DOM.
+
+I started with an if statement that was created to see if browsers accept the dialog. If so, perform the following functions and if not, do nothing. in this if statement I search for my elements (delete button and form/form container) or create my elements (create dialog).
+
+the second thing i do is add a styling class to my dialog + tell it where to load it and what to load into it. My dialog is loaded into the body and my dialog loads into the form/form container. This means that I cannot style my dialogue within the page it is in, this is something I did not count on and I have to look at where and how to style it. I chose to do the basic styling in the global CSS and leave the rest to the content.
+
+I now create a second if statement that checks whether the "showDialogBtn" exists. I put this in an if statement in case I decide to get rid of the button. This button has a preventive default on it to stop normal behavior. Now that it's not going to search for the form on the page, I'll let it open the dialog.
+
+De dialog heeft ook een button nodig om het te sluiten. Ik gebruikt reusable button component voor all mijn buttons Ik moet even kijken hoe ik een hidden state er aan mee kan geven. Als javascript aan staat dan wordt het false en kan je de button zien. Daarnaast laat ik de knop  de dialog sluiten on klik.
+
+```js
+onMount(async () => {
+		if ('showModal' in document.createElement('dialog')) {
+			const showDialogBtn = document.getElementById('Delete');
+			const newDialog = document.createElement('dialog');
+			const DeleteForm = document.getElementById('DeleteFormContainer');
+
+			newDialog.classList.add('custom-dialog');
+			document.body.append(newDialog);
+			newDialog.append(DeleteForm);
+
+			if (showDialogBtn) {
+				showDialogBtn.addEventListener('click', (event) => {
+					newDialog.showModal();
+					event.preventDefault();
+				});
+			}
+
+			closeBtn.hidden = false;
+			closeBtn.addEventListener('click', () => {
+				newDialog.close();
+			});
+		}
+	});
+```
