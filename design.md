@@ -75,3 +75,14 @@ Then, I divided the match information into teams and players. On the summary pag
 ![Mobile Design 2](https://github.com/rosahoffer/lets-jam-webapplicatie/assets/112861375/5d4f6bce-a09a-43d4-bd64-d645a2cf2d0a)
 
 If you want to take a look at the Figma file, click [here](https://www.figma.com/file/uojN8UrZNHsmxSg45CbTPa/Responsive-Dashboard-Ulti.TV?type=design&node-id=0%3A1&mode=design&t=oOj50TKJbhZWvdXx-1).
+
+## Aangepast design create page's
+> Work by Sascha
+
+De opdracht gever had een ander idee/beeld op de flow van hoe onze website werkt. Hij ziet niet de noodzaak van de create player en create team, als het aan hem licht mag alles in de create tournament/create match. Ik heb daarom de design een beetje aangepast waarbij de flow anders is. Inplaats van dat je een team koppelt aan spelers of een speler koppelt aan een team laat ik alleen een team en speler aanmaken. Als ze gemaakt zijn bestaan ze en kunnen we ze koppelen wanneer een match word gemaakt. 
+
+Door het op dit manier te maken is het duidelijke in de coden hoe het werkt en is de flow van een headless smc ook duidelijke om dit te maken. Hieronder zie je een figma link waarbij je de oude en nieuwe flow kan zien.
+
+https://www.figma.com/proto/8ky1bKZd1AVCQKnPlJDUhL/ulti.tv?type=design&node-id=604-41052&t=mLJ1c72SvRV86HL8-0&scaling=scale-down&page-id=43%3A49308&starting-point-node-id=43%3A49309
+
+![Frame 117](https://github.com/Sascha-davidson/lets-jam-webapplicatie/assets/112861160/5fbec191-a0c7-4fd2-b098-e3f01b55c4a7)
