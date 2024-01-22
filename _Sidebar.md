@@ -27,5 +27,5 @@
 [👤 Siem](https://github.com/Siem-P)  
 
 ## ✨ Extra's
-[Stand Ups](./Stand Ups)  
+[Stand Ups](./Stand)  
 [samenwerken + regels](./samenwerken-en-regels)
