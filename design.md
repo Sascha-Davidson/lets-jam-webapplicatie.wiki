@@ -85,4 +85,6 @@ Door het op dit manier te maken is het duidelijke in de coden hoe het werkt en i
 
 https://www.figma.com/proto/8ky1bKZd1AVCQKnPlJDUhL/ulti.tv?type=design&node-id=604-41052&t=mLJ1c72SvRV86HL8-0&scaling=scale-down&page-id=43%3A49308&starting-point-node-id=43%3A49309
 
+Ik heb Ralph gevraagd of hij de nieuwe design wilde bekijken wat hij er van vind en of het toepasselijk is van de bestaande design.
+
 ![Frame 117 (2)](https://github.com/Sascha-davidson/lets-jam-webapplicatie/assets/112861160/95eca683-3038-43a6-954e-39d6af18ff1e)
