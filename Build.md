@@ -145,3 +145,79 @@ Het desktop design is een grid waar alle secties op een bepaald vlak zitten. Voo
 
 Door het gebruiken van custom properties is het mogelijk om met enkele regels een gehele layout te veranderen, mits de HTML structuur goed is opgebouwd. Uiteindelijk is dit de juiste oplossing gecombineerd met het design. Op deze manier is het mogelijk voor de eindgebruiker om deze pagina op een kleiner scherm te bekijken.
 
+## Complexer reusable components
+Ik heb van uits school geleerd hoe ik strings kan mee exporteren met een component. Wat ik nog niet wist is hoe ik meerdere stylen kan meegeven aan componenten. Doordat ik dot nog niet wist het ik als oplossing al gouw meerdere componenten gemaakt om dit op te lossen. Je kan een class exporteren en stylen op de plek waar je het wilt inporteren, dit is niet handig omdat de styling niet bij de component zit en ik de zelfde styling moet herhalen als ik de zelfd knop op meerdere plekken wil. Ook is het niet dry. 
+
+Luuk heeft mij een techniek laten zien hoe ik dit wel op een goede manier doe. Binnen een component maak je meerdere classes aan, deze classes style je op de verschillende manieren dat je de component nodig heb / wilt gaan gebruiken. Bij het exporteren exporteer je de class en zet je het als primary (`class-string = ".primary"`). Op deze manier heeft de component altijd de primary styling en kan je de `class-string` aanpassen naar een andere klas als je een ander styling nodig hebt. Hieronder zie je mijn eerste voorbeeld hoe ik dit op een knop heb toegepast:
+
+```html
+<script>
+	export let ButtonType, ButtonText, Form, ID;
+	export let severity = 'primary';
+</script>
+
+<button class={severity} id="{ID}" type={ButtonType} form={Form}>{ButtonText}</button>
+
+<style>
+	button {
+		border-radius: 50rem;
+		padding: 0.5rem 1.2rem;
+		font-size: 1rem;
+		font-family: var(--primary-font-family);
+		height: fit-content;
+		width: fit-content;
+		cursor: pointer;
+
+
+		background-color: var(--background-color);
+		border: 3px solid var(--border-color);
+		color: var(--tekst-color);
+
+	}
+
+	.primary {
+		--background-color: hsl(161, 49%, 58%);
+		--border-color: hsl(161, 49%, 58%);
+		--tekst-color: white;
+
+		box-shadow: var(--box-shadow);
+	}
+
+	.primary:is(:hover, :focus) {
+		--background-color: hsl(161, 49%, 30%);
+		--border-color: hsl(161, 49%, 30%);
+	}
+
+	.secondary {
+		--background-color: white;
+		--border-color: white;
+		--tekst-color: white;
+	}
+
+	.ghost {
+		--background-color: transparent;
+		--border-color: hsl(161, 49%, 58%);
+		--tekst-color: hsl(161, 49%, 58%);
+	}
+
+  .ghost:is(:hover, :focus) {
+		--border-color: hsl(161, 49%, 30%);
+		--tekst-color: hsl(161, 49%, 30%);
+	}
+
+  .warning {
+		box-shadow: var(--box-shadow);
+
+		--background-color: hsl(0, 46%, 58%);
+		--border-color: hsl(0, 46%, 58%);
+		--tekst-color: white;
+	}
+
+	.warning:is(:hover, :focus) {
+		--background-color: hsl(0, 46%, 30%);
+		--border-color: hsl(0, 46%, 30%);
+	}
+</style>
+```
+
+Ik heb hierboven de class `severity` op mijn button staan. 
