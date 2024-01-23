@@ -109,9 +109,13 @@ onMount(async () => {
 
 ## Mobile first layout - Statreader
 
+
+### De vraag signaleren 
 Vorige sprint is er tijdens de sprintreview besproken dat het wel interessant zou zijn voor de eindgebruiker, om het dashboard op een mobiele telefoon te kunnen gebruiken. Uiteraard hebben we onze handen opnieuw ineen geslagen om hiervoor een oplossing te verzinnen. Hiervoor is een design gemaakt die makkelijk door de eindgebruiker navigeerbaar zou zijn.
 
+### Het knelpunt & de oplossingsrichting
 Het desktop design is een grid waar alle secties op een bepaald vlak zitten. Voor mobiel zou dit niet werken, omdat het niet goed gebouwd was. Hiervoor moest de HTML en CSS iets anders opgebouwd worden. Zie [commit](47a5efa5588cde6921117b9dba74f00541c2a4c6) waar hier opnieuw structuur in is gebracht. Dit was een van de knelpunten van deze taak. Met custom properties is dit makkelijk opgelost.
+
 
 ```css
 /*  Here is the default styling for the grid */
@@ -139,4 +143,5 @@ Het desktop design is een grid waar alle secties op een bepaald vlak zitten. Voo
 }
 ```
 
+Door het gebruiken van custom properties is het mogelijk om met enkele regels een gehele layout te veranderen, mits de HTML structuur goed is opgebouwd. Uiteindelijk is dit de juiste oplossing gecombineerd met het design. Op deze manier is het mogelijk voor de eindgebruiker om deze pagina op een kleiner scherm te bekijken.
 
