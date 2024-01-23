@@ -13,4 +13,6 @@
 
 ## Teamcanvas
 
-<img width="739" alt="Screenshot 2024-01-22 at 16 30 38" src="https://github.com/Sascha-davidson/lets-jam-webapplicatie/assets/64197688/7136f9a9-39e1-4b48-8fb7-64c2a29292e3">
+Link to the [teamcanvas](https://miro.com/app/board/uXjVN8G9gDI=/)
+
+![image](https://github.com/Sascha-davidson/lets-jam-webapplicatie/assets/64197688/a6f6b7c8-ea0e-4e05-87d8-c616d055f535)
