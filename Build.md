@@ -150,6 +150,7 @@ Ik heb van uits school geleerd hoe ik strings kan mee exporteren met een compone
 
 Luuk heeft mij een techniek laten zien hoe ik dit wel op een goede manier doe. Binnen een component maak je meerdere classes aan, deze classes style je op de verschillende manieren dat je de component nodig heb / wilt gaan gebruiken. Bij het exporteren exporteer je de class en zet je het als primary (`class-string = ".primary"`). Op deze manier heeft de component altijd de primary styling en kan je de `class-string` aanpassen naar een andere klas als je een ander styling nodig hebt. Hieronder zie je mijn eerste voorbeeld hoe ik dit op een knop heb toegepast:
 
+### reusable button components
 ```html
 <script>
 	export let ButtonType, ButtonText, Form, ID;
@@ -220,4 +221,17 @@ Luuk heeft mij een techniek laten zien hoe ik dit wel op een goede manier doe. B
 </style>
 ```
 
-Ik heb hierboven de class `severity` op mijn button staan. 
+Ik heb hierboven de class `severity` op mijn button staan. Deze exporteer ik met de class primary, hierdoor gaat op alle pagina's een primary button te kommen staan als ik het niet verander. Ik kan op de plek waar ik de component inlaad de severity bij zeten en de styling veranderen naar bijvoorbeeld ghost om mijn ghost button te krijgen. Hiermee kan ik meerdere design maken en inladen welken ik nodig heb. 
+
+### reusable components
+deze techniek heb ik ook toegepast op mijn ander componenten zoals mijn inputs. In deze componenten heb ik al eerder bepaalde typing wille mee geven zoals hidden, value of required, Dit lukte niet omdat ik op sommige plekken niet een required form het of sommige dingen geen hidden state. Dit heb ik nu kunnen veranderen doordat ik ze als empty kan exporteren.
+
+```js
+<script>
+    export let required ="";
+    export let hidden ="";
+    export let value ="";
+</script>
+
+```
+
