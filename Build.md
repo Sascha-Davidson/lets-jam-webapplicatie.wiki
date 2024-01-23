@@ -111,4 +111,31 @@ onMount(async () => {
 
 Vorige sprint is er tijdens de sprintreview besproken dat het wel interessant zou zijn voor de eindgebruiker, om het dashboard op een mobiele telefoon te kunnen gebruiken. Uiteraard hebben we onze handen opnieuw ineen geslagen om hiervoor een oplossing te verzinnen. Hiervoor is een design gemaakt die makkelijk door de eindgebruiker navigeerbaar zou zijn.
 
-Het desktop design is een grid waar alle secties op een bepaald vlak zitten. Voor mobiel zou dit niet werken, omdat het niet goed gebouwd was. Hiervoor moest de HTML en CSS iets anders opgebouwd worden. Zie [commit](47a5efa5588cde6921117b9dba74f00541c2a4c6) waar hier opnieuw structuur in is gebracht. 
+Het desktop design is een grid waar alle secties op een bepaald vlak zitten. Voor mobiel zou dit niet werken, omdat het niet goed gebouwd was. Hiervoor moest de HTML en CSS iets anders opgebouwd worden. Zie [commit](47a5efa5588cde6921117b9dba74f00541c2a4c6) waar hier opnieuw structuur in is gebracht. Dit was een van de knelpunten van deze taak. Met custom properties is dit makkelijk opgelost.
+
+```css
+.page__content {
+	--grid-columns: 1;
+	display: grid;
+	grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+	grid-template-areas:
+		'statistics'
+		'team_a'
+		'team_b';
+	flex: 1;
+	gap: 1em;
+	padding: 1rem;
+	height: 100%;
+}
+
+/* Below is the media query with the altered --grid-columns variable */
+
+@media only screen and (min-width: 48rem) {
+	.page__content {
+		--grid-columns: 3;
+		grid-template-areas: 'team_a statistics team_b';
+	}
+}
+```
+
+
