@@ -104,3 +104,11 @@ onMount(async () => {
 		}
 	});
 ```
+
+
+
+## Mobile first layout - Statreader
+
+Vorige sprint is er tijdens de sprintreview besproken dat het wel interessant zou zijn voor de eindgebruiker, om het dashboard op een mobiele telefoon te kunnen gebruiken. Uiteraard hebben we onze handen opnieuw ineen geslagen om hiervoor een oplossing te verzinnen. Hiervoor is een design gemaakt die makkelijk door de eindgebruiker navigeerbaar zou zijn.
+
+Het desktop design is een grid waar alle secties op een bepaald vlak zitten. Voor mobiel zou dit niet werken, omdat het niet goed gebouwd was. Hiervoor moest de HTML en CSS iets anders opgebouwd worden. Zie [commit](47a5efa5588cde6921117b9dba74f00541c2a4c6) waar hier opnieuw structuur in is gebracht. 
