@@ -1,6 +1,6 @@
-# Inhoudsopgave
+# Bulding phase
 
-[Kopnaam](./'Kopnaam')
+
 
 ## Projectstructuur - Bouwfase
 
