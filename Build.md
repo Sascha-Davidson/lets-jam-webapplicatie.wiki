@@ -114,6 +114,7 @@ Vorige sprint is er tijdens de sprintreview besproken dat het wel interessant zo
 Het desktop design is een grid waar alle secties op een bepaald vlak zitten. Voor mobiel zou dit niet werken, omdat het niet goed gebouwd was. Hiervoor moest de HTML en CSS iets anders opgebouwd worden. Zie [commit](47a5efa5588cde6921117b9dba74f00541c2a4c6) waar hier opnieuw structuur in is gebracht. Dit was een van de knelpunten van deze taak. Met custom properties is dit makkelijk opgelost.
 
 ```css
+/*  Here is the default styling for the grid */
 .page__content {
 	--grid-columns: 1;
 	display: grid;
